@@ -1,4 +1,4 @@
-**Configure the client app as a consumer in Jira, using application links:**
+**Configure JiraEX as a consumer in Jira, using application links:**
 
 1. In Jira, navigate to **cog icon > Applications > Application links.**
 2. In the field, ‘Enter the URL of the application you want to link’, enter any URL, e.g. http://example.com/ and click **Create new link**. You’ll get a warning that ‘No response was received from the URL you entered’. Ignore it and click **Continue**.
