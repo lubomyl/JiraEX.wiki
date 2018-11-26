@@ -9,12 +9,10 @@
 4. The next screen of the Link applications dialog is where you enter the consumer details for the sample client. Set it to the following values:
 * **Consumer key** = OauthKey
 * **Consumer name** = JiraEX
-* **Public key** = **
-MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDlji7b2ToTHoAhI7dOGWzCbJ2+
+* **Public key** = MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDlji7b2ToTHoAhI7dOGWzCbJ2+
 /VSpsSuym3WElSWBorUEOmQi6BEM+9AQJdVlv1RSDO3R+WCfoIW3hBPHqOh69Nsi
 s7OOIdABbtchbxsVOyb16ISflAK5rPS/zhkBU3F9ehdoe+U+/r/FyHx1cSdy3DCY
 LwG5i79czKQYZIkWMQIDAQAB
-**
 5. Click **Continue**. You should end up with an application link that looks like like this:
 
 
